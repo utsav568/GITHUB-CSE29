@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media query</title>
+    <style>
+        body{
+            background-color: magenta;
+           
+        }
+        @media(max-width:600px){
+            /* for phone */
+            body{
+                background-color: rebeccapurple;
+
+            }
+            div::after{
+                content: 'hello';
+            }
+        }
+         @media(min-width:600px){
+            /* for phone */
+            body{
+                background-color: rgb(14, 164, 22);
+
+            }
+            div::after{
+                content: 'utsav';
+            }
+        }
+
+        div{
+            text-align: center;
+            font-size: large;
+          
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

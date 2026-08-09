@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow and z-index</title>
+    <style>
+   p {
+    height: 250px;
+    width: 250px;
+    background-color: rgb(59, 207, 59);
+    overflow:auto;
+    justify-content: center;
+ }
+ .one{
+    height:50px;
+    width:50px;
+    background-color: white;
+    border:2px solid red;
+    position: absolute;
+    top:1px;
+    z-index: -1;
+
+ }
+ .two{
+    height:50px;
+    width:50px;
+    background-color: rgb(201, 16, 186);
+    position: absolute;
+    top:0;
+    z-index: 2;
+
+
+ }
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae earum accusantium non excepturi sunt voluptatum tempore dolor asperiores, laboriosam assumenda consequatur inventore, impedit fugiat a ab ipsam recusandae explicabo! Odit consectetur porro a, ut provident asperiores nisi deleniti mollitia voluptatum obcaecati tenetur, repudiandae neque voluptate aliquid, non quod autem magnam aspernatur exercitationem velit id. Error ex iure dolorum id distinctio, sapiente totam ut. Impedit assumenda cum nemo libero dolor, deserunt molestias? Corrupti quidem veniam, nisi deserunt assumenda exercitationem, magni eveniet mollitia reiciendis doloremque sit fuga repellendus culpa maxime minus labore magnam pariatur, fugiat voluptas temporibus animi! Autem tempore saepe reprehenderit!</p>
+    <div class="one"></div>
+    <div class="two"></div>
+</body>
+</html>
