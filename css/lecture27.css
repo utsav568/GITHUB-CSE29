@@ -1,0 +1,37 @@
+.cont{
+    display:flex;
+     border: 2px solid rgb(14, 145, 49);
+     flex-direction:row;
+     flex-wrap: wrap;
+     /* justify-content: center;
+     align-items: center; */
+     height:300px;
+     
+     
+}
+
+
+.box{
+    height:100px;
+    width:100px;
+    text-align: center;
+}
+.box1{
+    background-color: red;
+    flex-grow: 3;
+}
+.box2{
+    background-color: green;
+    /* order: 1;
+    flex-grow: 2; */
+  
+}
+.box3{
+    background-color: blue;
+    /* flex-shrink: 3; */
+    align-self: center;
+    align-content: stretch;
+
+
+  
+}

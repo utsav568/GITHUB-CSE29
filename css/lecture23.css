@@ -2,6 +2,6 @@ div{
     height:100px;
     width:100px;
     background-color: rgb(10, 10, 10);
-    float: none;
+    float:right;
     /* right,left so the div doesnot moves */
 }

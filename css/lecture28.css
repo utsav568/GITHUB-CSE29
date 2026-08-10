@@ -1,0 +1,25 @@
+.cont{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* repeat(3,1fr,2,1fr) or repeat(3,1fr) */
+    grid-template-columns: minmax(10px ,1fr) minmax(10px,2fr) minmax(10,1fr);
+    grid-template-rows: 300px 300px 300px;
+    
+}
+.box{
+    /* height:100px;
+    width:100px; */
+    margin:10px;
+
+}
+.box1{
+    background-color: red;
+    /* grid-coloumn start = 1 */
+    /* grid-coloumn end = 1 */
+}
+.box2{
+    background-color:green;
+}
+.box3{
+    background-color: blue;
+}
